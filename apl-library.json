@@ -1,0 +1,20 @@
+{
+  "name": "pyttsx3",
+  "package": "pyttsx3",
+  "version": "1.0.0",
+  "title": "مكتبة pyttsx3 — مكتبة pyttsx3 للغة APL للغة APL",
+  "description": "مكتبة pyttsx3 للغة APL. كلمات عربية للغة APL تلف حزمة pyttsx3.",
+  "entry": "pyttsx3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyttsx3"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyttsx3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyttsx3"
+}
